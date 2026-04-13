@@ -14,7 +14,7 @@
   --bg-card:      #ffffff;
   --ink:          #59344F;      /* near-black warm */
   --ink-mid:      #4a4641;      /* body text */
-  --ink-muted:    #a9a5a3;      /* captions, meta */
+  --ink-muted:    #6d2e46;      /* captions, meta */
   --navy:         #688c76;      /* primary accent */
   --navy-light:   #8BBF9F;      /* link hover */
   --rule:         #dedad4;
@@ -295,10 +295,25 @@ a:focus-visible {
 
 /* Figure */
 .figure-caption {
+  display: inline-block;
+  max-width: min(100%, var(--measure));
   text-align: center;
-  color: --ink-muted;
-  font-size: 0.85em;
+  color: var(--ink-muted);
+  font-size: 0.8em;
+  line-height: 1.2;
   margin-top: 0.5em;
+}
+
+.figure-caption em {
+  display: inline-block;
+  font-family: var(--font-mono);
+  color: var(--ink);
+  font-style: normal;
+  font-size: 0.78em;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  margin-bottom: 0.15em;
 }
 
 /* Last-updated stamp */
@@ -502,7 +517,7 @@ details > div p {
 .page-content iframe {
   display: block;
   width: 100%;
-  max-width: 700px;
+  max-width: 650px;
   height: 700px;
   border: 1px solid var(--rule-strong);
   border-radius: var(--radius);
