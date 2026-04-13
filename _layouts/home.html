@@ -1,0 +1,20 @@
+---
+layout: default
+---
+
+<div class="home-wrap">
+  <div class="home-grid">
+    <div class="home-text">
+       <header class="page-header">
+        <h3 class="page-title">{{ page.title }}</h3>
+       </header>
+      {{ content }}
+    </div>
+    <div class="home-photo">
+      <img src="/SMiller_Photo.JPG" alt="Simona J. Miller" />
+    </div>
+  </div>
+  {% if page.last_modified_at %}
+  <p class="last-updated">This page was last updated {{ page.last_modified_at | date: "%B %-d, %Y" }}.</p>
+  {% endif %}
+</div>

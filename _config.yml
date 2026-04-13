@@ -1,12 +1,21 @@
-title: simona j. miller 
+title: simona j. miller
 email: smiller@caltech.edu
-description: >- 
-    gravitational-wave astrophysicist
-baseurl: "" 
-url: "https://simonajmiller.github.io" 
-github_username:  simonajmiller
+description: gravitational-wave astrophysicist
+baseurl: ""
+url: "https://simonajmiller.github.io"
+github_username: simonajmiller
 
-remote_theme: simonajmiller/hitchens
+markdown: kramdown
+kramdown:
+  math_engine: mathjax
+highlighter: rouge
+permalink: /:year/:month/:day/:title/
 
 plugins:
   - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md

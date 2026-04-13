@@ -1,26 +1,37 @@
 ---
+last_modified_at: 2025-04-10
 layout: home
 title: about me
 ---
 
-I am a fifth (and final) year Ph.D Candidate in Physics at the California Institute of Technology (**Caltech**), advised by [Dr. Katerina Chatziioannou](https://kchatziioannou.github.io/index.html) and studying the **spins of merging binary black hole systems with gravitational-wave data** from the Laser Interferometer Gravitational-wave Observatory (**LIGO**).
-I am broadly interested in how, when, and why we can infer properties of celestial compact objects like black holes and neutron stars, from both a **statistical** and **astrophysical** standpoint, as well as in **teaching and building a more inclusive, supportive culture in physics academia that serves the public good**.
-
-![Headshot](SMiller_Photo.JPG)
-
-*Research:* My Ph.D research focuses the measurability of the **spins of binary black holes** through their **gravitational-wave emission** for individual systems and their astrophysical population. 
-You can learn more about my research interests [here](/research/), and read my publications [here](/publications/). Code and data releases relevant to my work can be found on my [`github`](https://github.com/simonajmiller) page. 
+I am a final year Ph.D Candidate in Physics at the California Institute of Technology (**Caltech**) and soon-to-be Einstein Fellow in [**NASA's Hubble Postdoctoral Fellowship Program**](https://www.stsci.edu/stsci-research/fellowships/nasa-hubble-fellowship-program) at the **City University of New York**. 
+Broadly, I am interested in how, when, and why we can infer properties of celestial compact objects like black holes and neutron stars using gravitational waves, from both **astrophysical** and **statistical** standpoints. Additionally, I am passionate about **teaching and building a more inclusive, supportive culture in physics academia that serves the public good**.
 
 &nbsp;
 
-*Teaching and Mentoring:* I am passionate about teaching and mentoring undergraduate scientists.
-My mentoring philosophy centers on providing consistent, individually-tailored intra- and extra-curricular guidance and creating strong, community-based support structures. My skills and outlook stem from extensive experience with one-on-one mentorship, advocacy for increased representation, and leadership in community-building projects such as Caltech's graduate student and postdoc [union](caltechgpu.org/).
-You can read more about my mentoring philosophy [here](/mentoring/2025/04/10/example.html) and relevant experience [here](/teaching-mentoring-outreach/).
+I am a member of the [LIGO](https://ligo.org/)-Virgo-KAGRA scientific collaboration.
 
 &nbsp;
 
-*Retrospective:* I graduated summa cum laude from Smith College in 2020 with a Bachelor's in Physics, minor in Mathematics, and [thesis](https://scholarworks.smith.edu/theses/2305/) with highest honors. Before coming to Caltech in 2021, I then spent a year researching gravitational waves from rapidly rotating neutron stars in Germany at the Max Planck Institute for Gravitational Physics (also known as the Albert Einstein Institute) under a Fulbright Research Scholarship. 
+ <span style="color:#59344F; font-family:var(--font-mono); font-size:12pt;">RETROSPECTIVE:</span> 
+I graduated summa cum laude from **Smith College** in 2020 with a Bachelor's in Physics, minor in Mathematics, and [thesis](https://scholarworks.smith.edu/theses/2305/) with highest honors. Before coming to Caltech in 2021, I then spent a year researching rapidly rotating neutron stars in Germany at the [**Max Planck Institute for Gravitational Physics**](https://www.aei.mpg.de/) under a **Fulbright Research Scholarship.** Now at Caltech, I am in the research group of Professor [Katerina Chatziioannou](https://kchatziioannou.github.io/index.html).
+
 
 &nbsp;
 
-You can access my full *curriculum vitae* [here](/cv/), and feel free to reach out via email at `smiller@caltech.edu`.
+ <span style="color:#59344F; font-family:var(--font-mono); font-size:12pt;">RESEARCH: </span> 
+My Ph.D research focuses the measurability of the **spins of binary black holes** through their **gravitational-wave emission**, for both individual systems and their astrophysical population.
+You can learn more about my research interests [here](/research/) or access a list of my publications [here](/publications/). Code and data releases relevant to my work can be found on my [`github`](https://github.com/simonajmiller) page.
+
+&nbsp;
+
+ <span style="color:#59344F; font-family:var(--font-mono); font-size:12pt;">TEACHING AND MENTORING:</span> 
+Teaching and mentoring undergraduate scientists is a priority for me. 
+In Spring 2026 (during my graduate studies), I was a **Lecturer in Physics and Astronomy at Pomona College**, where I taught undergraduate Cosmology.
+You can read my mentoring philosophy [here](/mentoring/2025/04/10/example.html).
+My outlook stems from extensive experience with **one-on-one mentorship**, **advocacy for increased representation**, and **leadership in community-building projects** such as Caltech's graduate student and postdoc [union](caltechgpu.org/).
+
+
+&nbsp;
+
+You can access my full *curriculum vitae* [here](/cv/). Feel free to reach out via email at `smiller@caltech.edu`.
