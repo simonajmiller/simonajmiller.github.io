@@ -14,9 +14,7 @@ I am a member of the **[LIGO](https://ligo.org/)-Virgo-KAGRA** scientific collab
 &nbsp;
 
  <span style="color:#59344F; font-family:var(--font-mono); font-size:12pt;">RETROSPECTIVE:</span> 
-I graduated summa cum laude from **Smith College** in 2020 with a Bachelor's in Physics, minor in Mathematics, and [thesis](https://scholarworks.smith.edu/theses/2305/) with highest honors. Before beginning graduate school at the California Institute of Technology (**Caltech**) in 2021, I then spent a year in Germany at the [**Max Planck Institute for Gravitational Physics**](https://www.aei.mpg.de/) under a **Fulbright Research Scholarship.** 
-I received my **Ph.D in Physics** at Caltech in 2026, working in the research group of Professor [Katerina Chatziioannou](https://kchatziioannou.github.io/index.html).
-
+I received my **Ph.D in Physics** at the California Institute of Technology (**Caltech**) earlier this year (2026) in the research group of Professor [Katerina Chatziioannou](https://kchatziioannou.github.io/index.html), while also teaching astronomy at Pomona College. Previously, I graduated summa cum laude from **Smith College** in 2020 with a Bachelor's in Physics, minor in Mathematics, and [thesis](https://scholarworks.smith.edu/theses/2305/) with highest honors. Before beginning graduate school at Caltech in 2021, I spent a year first as a post-baccalaureate researcher at the **Flatiron Institute Center for Computational Astrophysics**, and then at the [**Max Planck Institute for Gravitational Physics**](https://www.aei.mpg.de/) under a **Fulbright Germany Research Scholarship.** 
 
 &nbsp;
 
