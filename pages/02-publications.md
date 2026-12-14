@@ -8,18 +8,21 @@ permalink: /publications/
 
 Citation metrics: [NASA ADS Library](https://ui.adsabs.harvard.edu/public-libraries/g6j_ipJIQZKOxXJ5gd9q1g).
 
-Author lists marked with "★" include an undergraduate research mentee as first or second author. Review articles are marked with "◊."
-
+Author lists marked with "★" include an undergraduate research mentee as first or second author. Articles which do not present my own research (e.g., Reviews, APS Viewpoints, etc.) are marked with "◊."
 
 ### First author publications:
 
-[19] ◊ *Evidence Mounts for Hierarchical Black Hole Mergers* (APS Viewpoint)  
+[20] *Put priors on what you want to measure: strongly- versus weakly-parametrized models in gravitational-wave population analyses*
+**S. J. Miller**, J. Heinzel, A. M. Farah, & S. Alvarez-Lopez
+Submitted to Physical Review D (Dec. 2026), [arXiv:2612.18010](https://arxiv.org/abs/2612.18010)
+
+[19] *Posterior Predictive Checks for Gravitational-wave Populations: Limitations and Improvements*  
+★ **S. J. Miller**, S. Winney, K. Chatziioannou, & P. M. Meyers  
+Physical Review D, 114, 104031 (Nov. 2026), [DOI](https://doi.org/10.1103/f1kr-t6xt), [arXiv:2604.06090](https://arxiv.org/abs/2604.06090)
+
+[18] ◊ *Evidence Mounts for Hierarchical Black Hole Mergers* (APS Viewpoint)  
 **S. J. Miller**.  
 Physics, 19, 96 (July 2026), [DOI](https://doi.org/10.1103/Physics.19.96)
-
-[18] *Posterior Predictive Checks for Gravitational-wave Populations: Limitations and Improvements*  
-★ **S. J. Miller**, S. Winney, K. Chatziioannou, & P. M. Meyers  
-Submitted to Physical Review D. Apr. 2026. [arXiv:2604.06090](https://arxiv.org/abs/2604.06090)
 
 [14] *Measuring spin precession from massive black hole binaries with gravitational waves: insights from time-domain signal morphology*  
 **S. J. Miller**, M. Isi, K. Chatziioannou, V. Varma, & S. Hourihane  
@@ -43,7 +46,7 @@ The Astrophysical Journal, 895, 128 (June 2020), [DOI](https://doi.org/10.3847/1
 
 [17] *Coalescing Compact Binary Parameter Estimation with Gravitational Waves in the Presence of non-Gaussian Transient Noise*  
 Y. Lecoeuche, J. McIver, A. Knee, R. Udall, K. Rink, S. Hourihane, **S. J. Miller**, K. Chatziioannou, D. Davis, & T. J. Massinger  
-Submitted to Classical and Quantum Gravity. Apr. 2026. [arXiv:2604.07668](https://arxiv.org/abs/2604.07668)
+Classical and Quantum Gravity, 43, 215014 (Nov. 2026), [DOI](https://doi.org/10.1088/1361-6382/aeb19f). [arXiv:2604.07668](https://arxiv.org/abs/2604.07668)
 
 [16] *Evidence of the pair instability gap in the distribution of black hole masses*  
 H. Tong, M. Fishbach, E. Thrane, M. Mould, T. A. Callister, A. Farah, N. Guttman, S. Banagiri, D. Beltran-Martinez, B. Farr, S. Galaudage, J. Godfrey, J. Heinzel, M. Kalomenopoulos, **S. J. Miller**, & A. Vijaykumar *(Authors after Guttman are alphabetical)*  
