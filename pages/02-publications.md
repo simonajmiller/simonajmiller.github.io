@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-07-22
+last_modified_at: 2026-12-14
 layout: page
 title: publications
 permalink: /publications/
@@ -12,7 +12,7 @@ Author lists marked with "★" include an undergraduate research mentee as first
 
 ### First author publications:
 
-[20] *Put priors on what you want to measure: strongly- versus weakly-parametrized models in gravitational-wave population analyses*
+[20] *Put priors on what you want to measure: strongly- versus weakly-parametrized models in gravitational-wave population analyses*  
 **S. J. Miller**, J. Heinzel, A. M. Farah, & S. Alvarez-Lopez
 Submitted to Physical Review D (Dec. 2026), [arXiv:2612.18010](https://arxiv.org/abs/2612.18010)
 
