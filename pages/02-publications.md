@@ -20,8 +20,8 @@ Submitted to Physical Review D (Dec. 2026), [arXiv:2612.18010](https://arxiv.org
 ★ **S. J. Miller**, S. Winney, K. Chatziioannou, & P. M. Meyers  
 Physical Review D, 114, 104031 (Nov. 2026), [DOI](https://doi.org/10.1103/f1kr-t6xt), [arXiv:2604.06090](https://arxiv.org/abs/2604.06090)
 
-[18] ◊ *Evidence Mounts for Hierarchical Black Hole Mergers* (APS Viewpoint)  
-**S. J. Miller**.  
+[18] *Evidence Mounts for Hierarchical Black Hole Mergers* (APS Viewpoint)  
+◊ **S. J. Miller**.  
 Physics, 19, 96 (July 2026), [DOI](https://doi.org/10.1103/Physics.19.96)
 
 [14] *Measuring spin precession from massive black hole binaries with gravitational waves: insights from time-domain signal morphology*  
